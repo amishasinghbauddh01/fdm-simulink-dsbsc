@@ -1,0 +1,9 @@
+# MATLAB / Simulink temporary and generated files
+*.asv
+*.slxc
+slprj/
+*_grt_rtw/
+*.mex*
+*.mat
+*.r20*
+*.autosave
